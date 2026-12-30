@@ -2,7 +2,7 @@
 (() => {
 const $ = i => document.getElementById(i), A = window.ASSETS;
 const D = {
- de: { try: 'Mit Daumen testen', make: 'Video erstellen', play: 'Abspielen', pause: 'Pause', pvl: 'Vorschau des Videos', scrubl: 'Zeitpunkt', close: 'Schließen', cancel: 'Abbrechen',
+ de: { try: 'Mit Daumen testen', make: 'Video erstellen', play: 'Abspielen', pause: 'Pause', pvl: 'Vorschau des Videos', scrubl: 'Zeitpunkt', close: 'Schließen', legal: 'Impressum', aiPic: 'Tiere, Overall und Wiese sind KI-generierte Bilder.', cancel: 'Abbrechen',
   tabs: ['Motiv', 'Szene', 'Texte', 'Ablauf', 'Prompts'], who: 'Wer fliegt?', panda: 'Panda', owl: 'Eule', pig: 'Schwein', npc: 'Dein Kopf', own: 'Eigenes',
   stand: 'Stehend', flying: 'Im Flug', pick: 'Foto wählen', pickP: 'Bild wählen', redo: 'Neu ausschneiden', size: 'Größe', height: 'Höhe', tilt: 'Neigung',
   npcHint: 'Dein Foto bleibt auf diesem Gerät, außer du schickst den Kopf im Link mit. Ohne zweites Foto wird für den Flug das erste benutzt.', npcEx: 'Beispielkopf, bis du ein Foto wählst.', ownHint: 'Am besten PNG mit transparentem Hintergrund, 3:4. Einfarbiger Hintergrund wird automatisch entfernt. Passende Bild-Prompts findest du unter „Prompts“.',
@@ -14,7 +14,7 @@ const D = {
   hold: 'Beide Daumen auflegen und halten', holdM: 'Maus oder Leertaste gedrückt halten', exRun: 'Video wird erstellt', exDone: 'Dein Video ist fertig', exErr: 'Das hat nicht geklappt', exInfo: 'Bitte dieses Fenster geöffnet lassen.', exNo: 'Dieser Browser kann keine Videos aufnehmen. Mit aktuellem Chrome, Edge oder Safari geht es.', exFail: 'Beim Erstellen ist ein Fehler aufgetreten. Versuch es noch einmal oder wähle ein kleineres Format.', save: 'Video speichern', saved: 'Gespeichert', saveNo: 'Speichern wurde abgebrochen oder ist hier nicht möglich.', back: 'Zurück', mute: 'Ohne Ton. Musik fügst du direkt in TikTok oder Instagram hinzu.', imgErr: 'Dieses Bild lässt sich nicht öffnen. Bitte JPG, PNG oder WebP nehmen.',
   share: 'Teilen', shH: 'Video teilen', an: 'An', von: 'Von', opt: 'freiwillig', oL: 'Link zum Auspacken', oLp: 'Umschlag öffnen, dann mit den Daumen fliegen', oG: 'GIF', oGp: 'für WhatsApp und andere Chats', oV: 'Video (MP4)', oVp: 'für TikTok, Reels und Shorts', oLn: 'Eigene Tierbilder passen nicht in einen Link. Nimm dafür GIF oder Video.', lH: 'Dein Link ist fertig', lB: b => `Gültig bis ${b}. Wer den Link hat, kann ihn öffnen.`, lC: 'Link kopieren', lG: 'Link teilen', lT: 'Selbst öffnen', lS: b => `Post für dich, gültig bis ${b}. Der Link ist lang, das gehört so: Der Inhalt steckt darin.`, lK: 'Mein ausgeschnittener Kopf soll mit in den Link', lKn: 'Ohne Häkchen fliegt der Panda im Overall.', lO: 'Dein eigener Hintergrund ist nicht im Link, dort erscheint die Wiese.', lQ: 'QR-Code zum Scannen', lQn: 'Für einen QR-Code ist der Link zu lang.', pA: n => 'Post für ' + (n || 'dich'), pV: n => 'von ' + n, pO: 'Umschlag öffnen', pE: 'Dieser Link ist abgelaufen', pX: 'Dieser Link ist unvollständig', pEn: 'Links gelten 24 Stunden. Lass ihn dir noch einmal schicken.', pN: 'Noch einmal', pB: 'Selbst eins bauen', pP: 'Ohne Halten abspielen', gH: 'Dein GIF ist fertig', gR: 'GIF wird erstellt', gN: 'Kürzer und kleiner als das Video, damit es in Chats passt.', saveG: 'GIF speichern',
   def: ['Leg deine Daumen hierhin', 'Gut festhalten!', 'Danke für deine Zeit!', 'Hab einen schönen Tag'] },
- en: { try: 'Try with thumbs', make: 'Create video', play: 'Play', pause: 'Pause', pvl: 'Video preview', scrubl: 'Position', close: 'Close', cancel: 'Cancel',
+ en: { try: 'Try with thumbs', make: 'Create video', play: 'Play', pause: 'Pause', pvl: 'Video preview', scrubl: 'Position', close: 'Close', legal: 'Imprint', aiPic: 'Animals, overall and meadow are AI-generated pictures.', cancel: 'Cancel',
   tabs: ['Animal', 'Scene', 'Texts', 'Timing', 'Prompts'], who: 'Who is flying?', panda: 'Panda', owl: 'Owl', pig: 'Pig', npc: 'Your head', own: 'Custom',
   stand: 'Standing', flying: 'Flying', pick: 'Choose photo', pickP: 'Choose image', redo: 'Cut out again', size: 'Size', height: 'Height', tilt: 'Tilt',
   npcHint: 'Your photo stays on this device unless you send the head in a link. Without a second photo, the first one is used in flight too.', npcEx: 'Sample head until you choose a photo.', ownHint: 'Ideally a PNG with a transparent background, 3:4. A plain background is removed automatically. Matching image prompts are under “Prompts”.',
@@ -199,6 +199,7 @@ const pages = [
     const go = k => pickFile(c => { own[k] = prepOwn(c); actorCache = {}; change(k === 'fly' ? S.t1 + 1 : 0); render(); });
     out.push(el('div', { class: 'two' }, slot('idle', T('stand'), own.idle || own.fly || img['panda-idle'], T('pickP'), () => go('idle')), slot('fly', T('flying'), own.fly || own.idle || img['panda-fly'], T('pickP'), () => go('fly'))), el('p', { class: 'hint', text: T('ownHint') }));
   }
+  if (S.who !== 'own') out.push(el('p', { class: 'hint', text: T('aiPic') }));
   return out;
  },
  () => {
@@ -256,6 +257,7 @@ $('panel').addEventListener('touchend', e => { if (!sx) return; const dx = e.cha
 function lang(l) {
   S.lang = l; document.documentElement.lang = l; $('de').setAttribute('aria-pressed', l === 'de'); $('en').setAttribute('aria-pressed', l === 'en');
   document.querySelectorAll('[data-i]').forEach(e => e.textContent = T(e.dataset.i)); document.querySelectorAll('[data-al]').forEach(e => e.setAttribute('aria-label', T(e.dataset.al)));
+  $('legal').href = 'legal.html#' + l; $('legal').hidden = !!window.claude;
   setPlay(playing); tabs(); if (ready) { render(); change(); }
 }
 $('de').onclick = () => lang('de'); $('en').onclick = () => lang('en');
