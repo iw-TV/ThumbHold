@@ -15,6 +15,7 @@ p{margin:0}.hint{font-size:14px;color:var(--soft)}
 
 .app{height:100%;display:grid;grid-template:auto auto minmax(0,1fr) auto/minmax(0,1fr)}
 header{display:flex;align-items:center;justify-content:space-between;padding:4px 16px;background:var(--field)}
+header h1{margin-right:auto}#legal{display:flex;align-items:center;min-height:44px;padding:0 10px;font-size:14px;color:var(--soft)}
 .lang{display:flex}.lang button{min-width:44px;height:44px;font-weight:600;font-size:14px;color:var(--soft)}
 .lang button[aria-pressed=true]{color:var(--acc);text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:2px}
 

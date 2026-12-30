@@ -19,7 +19,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       # Nur was die Seite braucht, ohne Quelldateien und Werkzeuge
-      - run: mkdir site && cp -r index.html *.css *.js lib p LICENSE ASSETS-LICENSE.md site/
+      - run: mkdir site && cp -r *.html *.css *.js lib p LICENSE ASSETS-LICENSE.md THIRD-PARTY-NOTICES.md site/ && mkdir site/fonts && cp fonts/*.LICENSE site/fonts/
       - uses: actions/upload-pages-artifact@v5
         with:
           path: site

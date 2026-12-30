@@ -56,12 +56,15 @@ thumbhold/
 ├── assets.js           Bilder und Schriften, erzeugt aus assets/ und fonts/
 ├── assets/  fonts/     Quelldateien
 ├── lib/                MP4-Container und QR-Code (beide MIT)
-└── tools/pack-assets.py
+├── legal.html          Impressum, Datenschutz, Lizenzen (DE/EN)
+└── tools/              pack-assets.py packt Bilder ein, mark-ai.py kennzeichnet KI-Bilder
 ```
 
 Eigene Kopie? Dann `SITE` in `app.js` und die Adressen in `index.html` und `p/index.html` anpassen.
 
-Bilder in `assets/` geändert? Danach `python3 tools/pack-assets.py` ausführen.
+Bilder in `assets/` geändert? Danach `python3 tools/mark-ai.py assets/*` (nur bei KI-Bildern) und `python3 tools/pack-assets.py` ausführen.
+
+Bei einer eigenen Kopie auch Name und Kontakt in `legal.html` ersetzen.
 
 ## Technik
 
@@ -76,11 +79,17 @@ PNG im Format 864 x 1152 (3:4), transparent. Einfarbiger Hintergrund wird automa
 Die Tier- und Hintergrundbilder sind KI-generiert, erstellt mit Nano Banana (Google Gemini). Kein Foto, kein echtes Tier. Für das Repository wurden sie zugeschnitten und verkleinert.
 
 - Google beansprucht laut seinen [Nutzungsbedingungen](https://policies.google.com/terms?hl=de) kein Eigentum an solchen Bildern, kann anderen aber gleiche oder ähnliche erzeugen.
-- KI-Bilder dürfen nicht als von Menschen gemacht ausgegeben werden, um andere zu täuschen, siehe [Richtlinie zur unzulässigen Nutzung](https://policies.google.com/terms/generative-ai/use-policy?hl=de). Bitte den Hinweis stehen lassen, wenn du die Bilder weitergibst.
+- KI-Bilder dürfen nicht als von Menschen gemacht ausgegeben werden, um andere zu täuschen, siehe [Richtlinie zur unzulässigen Nutzung](https://policies.google.com/terms/generative-ai/use-policy?hl=de). Bitte den Hinweis stehen lassen, wenn du die Bilder weitergibst. In den Dateien steht er auch maschinenlesbar (IPTC-Feld „Digital Source Type“).
 - Google untersagt außerdem, damit KI-Modelle zu entwickeln.
 
 Du darfst die Bilder frei nutzen, ändern und weitergeben. Soweit Rechte daran bestehen, gilt auch hier MIT. Einzelheiten und Rechtslage: [ASSETS-LICENSE.md](ASSETS-LICENSE.md).
 
+## Kontakt
+
+Tobias Vatheuer, München: [LinkedIn](https://de.linkedin.com/in/tobias-vatheuer-aa22851a0). Ein privates Projekt, ohne Verbindung zu meinem Arbeitgeber.
+
 ## Lizenz
 
-Code: MIT, siehe [LICENSE](LICENSE). Bilder: siehe [ASSETS-LICENSE.md](ASSETS-LICENSE.md). Schriften Baloo 2, Onest und Caveat: SIL Open Font License 1.1. mp4-muxer: MIT, Vanilagy. qrcode-generator: MIT, Kazuhiko Arase.
+Code: MIT, siehe [LICENSE](LICENSE). Bilder: siehe [ASSETS-LICENSE.md](ASSETS-LICENSE.md). Schriften und andere fremde Teile behalten ihre eigenen Lizenzen, aufgelistet in [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
+
+Vibe Coding mit Claude. Tiere und Wiese sind KI-generiert, siehe [Bilder](#bilder).

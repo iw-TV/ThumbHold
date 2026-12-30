@@ -35,11 +35,17 @@ Vanilla JavaScript and Canvas 2D. `engine.js` draws every frame as a pure functi
 The animal and background pictures are AI generated, made with Nano Banana (Google Gemini). They are not photos of real animals. They were cropped and scaled down for this repository.
 
 - Under its [Terms of Service](https://policies.google.com/terms?hl=en), Google does not claim ownership of such pictures, but may generate the same or similar ones for others.
-- AI pictures must not be passed off as human-made in order to deceive, see the [Prohibited Use Policy](https://policies.google.com/terms/generative-ai/use-policy?hl=en). Please keep this note if you pass the pictures on.
+- AI pictures must not be passed off as human-made in order to deceive, see the [Prohibited Use Policy](https://policies.google.com/terms/generative-ai/use-policy?hl=en). Please keep this note if you pass the pictures on. The files also carry it in machine-readable form (IPTC field "Digital Source Type").
 - Google also does not allow using them to develop AI models.
 
 You may use, change and share the pictures freely. To the extent any rights exist in them, MIT applies here too. Details and legal background: [ASSETS-LICENSE.md](ASSETS-LICENSE.md).
 
+## Contact
+
+Tobias Vatheuer, Munich: [LinkedIn](https://de.linkedin.com/in/tobias-vatheuer-aa22851a0). A private project, not connected to my employer.
+
 ## License
 
-Code: MIT, see [LICENSE](LICENSE). Pictures: see [ASSETS-LICENSE.md](ASSETS-LICENSE.md). Fonts Baloo 2, Onest and Caveat: SIL Open Font License 1.1. mp4-muxer: MIT, Vanilagy. qrcode-generator: MIT, Kazuhiko Arase.
+Code: MIT, see [LICENSE](LICENSE). Pictures: see [ASSETS-LICENSE.md](ASSETS-LICENSE.md). Fonts and other parts by third parties keep their own licences, listed in [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
+
+Vibe coded with Claude. Animals and meadow are AI generated, see [Pictures](#pictures).
