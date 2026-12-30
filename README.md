@@ -32,8 +32,7 @@ flowchart LR
 - Der Inhalt steht hinter dem `#` im Link. Diesen Teil schickt der Browser nicht an den Server, gespeichert wird nichts.
 - **Wer den Link hat, kann ihn öffnen.** Er ist gepackt, nicht verschlüsselt. Schreib keine Geheimnisse hinein.
 - Links gelten 24 Stunden. Das prüft die Seite beim Öffnen, es ist aber kein Schloss: Mit Technikwissen lässt sich ein alter Link noch lesen.
-- Dein ausgeschnittener Kopf kommt nur in den Link, wenn du das Häkchen setzt. Der Link wird dann einige Tausend Zeichen lang und passt nicht mehr in einen QR-Code.
-- Eigene Tierbilder und Hintergründe passen nicht in den Link. Dafür gibt es GIF und Video.
+- **Eigene Bilder kommen nie in den Link.** Der Link enthält nur Texte und Einstellungen, und es gibt keinen Server, der Bilder speichert. Statt deines Kopfs oder Tiers erscheint der Panda, statt deines Hintergrunds die Wiese. Mit deinen Bildern geht es als GIF oder Video.
 
 ## Starten
 

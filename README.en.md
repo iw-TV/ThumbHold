@@ -18,7 +18,7 @@ A configurator for interactive "Put your thumbs here" short videos (TikTok, Reel
 
 ## The link
 
-The recipient opens an envelope, places both thumbs and flies, live in the browser. The content sits behind the `#`, a part browsers do not send to the server, so nothing is stored. Anyone with the link can open it: it is packed, not encrypted. Links are valid for 24 hours, which is a check by the page and not a lock. Your cut-out head is only included if you tick the box. Your own animal pictures and backgrounds are not included; use GIF or MP4 for those.
+The recipient opens an envelope, places both thumbs and flies, live in the browser. The content sits behind the `#`, a part browsers do not send to the server, so nothing is stored. Anyone with the link can open it: it is packed, not encrypted. Links are valid for 24 hours, which is a check by the page and not a lock. Your own pictures never go into the link: it only holds texts and settings, and there is no server that stores pictures. Recipients see the panda or the meadow instead. Use GIF or MP4 to show your own pictures.
 
 ## Run
 

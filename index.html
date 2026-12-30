@@ -45,7 +45,7 @@
  <div class="row"><button class="btn" id="cutx" data-i="cancel"></button><button class="btn pri" id="cutok" data-i="cutOk"></button></div>
 </div></dialog>
 <dialog id="dex" aria-labelledby="exh"><div class="dlg">
- <div class="dh"><h2 id="exh" aria-live="polite"></h2><button id="dx" data-al="close"><svg class="i"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+ <div class="dh"><h2 id="exh" tabindex="-1" autofocus aria-live="polite"></h2><button id="dx" data-al="close"><svg class="i"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
  <div id="p-pick">
   <div class="two"><label class="f"><span><span data-i="an"></span><small data-i="opt"></small></span><input type="text" id="san" maxlength="30" autocomplete="off"></label><label class="f"><span><span data-i="von"></span><small data-i="opt"></small></span><input type="text" id="svon" maxlength="30" autocomplete="off"></label></div>
   <div class="opts">
@@ -57,10 +57,9 @@
  <div id="p-run" hidden><div class="bar"><i id="exbar"></i></div><p class="hint" id="exinfo"></p><div class="row"><button class="btn" id="exx" data-i="cancel"></button></div></div>
  <div id="p-done" hidden><video id="exv" playsinline loop muted controls hidden></video><img id="exg" alt="" hidden><p class="hint" id="exnote"></p><div class="row"><button class="btn zur" data-i="back"></button><button class="btn pri" id="exs" hidden></button></div></div>
  <div id="p-lk" hidden>
+  <div id="lno" hidden><b data-i="nH"></b><p id="lnb"></p><button class="btn zur" data-i="nG"></button></div>
   <canvas id="qr" role="img" data-al="lQ"></canvas><p class="hint" id="lqn" data-i="lQn" hidden></p>
   <p id="lb"></p>
-  <label class="chk" id="lkw"><input type="checkbox" id="lk"><span><span data-i="lK"></span><br><small id="lkn"></small></span></label>
-  <p class="hint" id="lo" data-i="lO" hidden></p>
   <input type="text" id="lu" readonly aria-label="Link">
   <p class="hint" id="ls" role="status"></p>
   <div class="row"><button class="btn" id="lt" data-i="lT"></button><button class="btn" id="lc" data-i="lC"></button><button class="btn pri" id="lg" data-i="lG" hidden></button></div>
