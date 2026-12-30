@@ -1,0 +1,35 @@
+# ThumbHold
+
+A configurator for interactive "Put your thumbs here" short videos (TikTok, Reels, Shorts). Runs entirely in the browser: no upload, no account, no subscription. [Deutsche Version](README.md)
+
+**[Open ThumbHold](https://iw-tv.github.io/ThumbHold/)**
+
+![Four steps on a phone: envelope, the card comes out, place both thumbs, the panda flies](docs/auspacken.jpg)
+
+## What it does
+
+- **Two phases:** the animal stands calmly on a light background while two thumb pads pulse. Then it takes off and flies towards you, paws pinned under your thumbs.
+- **Animals:** red panda, owl, pig, your own head on an overall, or any animal as a PNG.
+- **Your head:** pick a photo, cut it out with an oval or freehand. No AI, the photo never leaves the device.
+- **Scene, texts, timing:** background, light, motion, four texts, durations and thumb height.
+- **Try it:** full screen, place both thumbs and hold. On a computer, hold the mouse button or space bar.
+- **Share:** as a link with an envelope to open (with QR code), as a GIF for chats or as an MP4 (H.264), 1080p or 720p, no sound.
+- **Prompts:** templates for creating matching animals and backgrounds with an image generator.
+
+## The link
+
+The recipient opens an envelope, places both thumbs and flies, live in the browser. The content sits behind the `#`, a part browsers do not send to the server, so nothing is stored. Anyone with the link can open it: it is packed, not encrypted. Links are valid for 24 hours, which is a check by the page and not a lock. Your cut-out head is only included if you tick the box. Your own animal pictures and backgrounds are not included; use GIF or MP4 for those.
+
+## Run
+
+Double-click `index.html`. No server, no build. For GitHub Pages: Settings > Pages > Deploy from a branch > `main` / root.
+
+After changing files in `assets/` or `fonts/`, run `python3 tools/pack-assets.py`.
+
+## How it works
+
+Vanilla JavaScript and Canvas 2D. `engine.js` draws every frame as a pure function of time. `export.js` renders frame by frame with WebCodecs and falls back to `canvas.captureStream()` with `MediaRecorder`.
+
+## License
+
+Code: MIT, see [LICENSE](LICENSE). Fonts Baloo 2, Onest and Caveat: SIL Open Font License 1.1. mp4-muxer: MIT, Vanilagy. qrcode-generator: MIT, Kazuhiko Arase. The animal and background pictures are AI generated.
