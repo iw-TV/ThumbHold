@@ -83,7 +83,7 @@ Die Tier- und Hintergrundbilder sind KI-generiert, erstellt mit Nano Banana (Goo
 - KI-Bilder dürfen nicht als von Menschen gemacht ausgegeben werden, um andere zu täuschen, siehe [Richtlinie zur unzulässigen Nutzung](https://policies.google.com/terms/generative-ai/use-policy?hl=de). Bitte den Hinweis stehen lassen, wenn du die Bilder weitergibst. In den Dateien steht er auch maschinenlesbar (IPTC-Feld „Digital Source Type“).
 - Google untersagt außerdem, damit KI-Modelle zu entwickeln.
 
-Die MIT-Lizenz gilt für den Code, nicht für die Bilder.
+Du darfst die Bilder frei nutzen, ändern und weitergeben. Soweit Rechte daran bestehen, gilt auch hier MIT. Einzelheiten und Rechtslage: [ASSETS-LICENSE.md](ASSETS-LICENSE.md).
 
 ## Kontakt
 
@@ -91,6 +91,6 @@ Tobias Vatheuer, München: [LinkedIn](https://de.linkedin.com/in/tobias-vatheuer
 
 ## Lizenz
 
-Code: MIT, siehe [LICENSE](LICENSE). Schriften und andere fremde Teile behalten ihre eigenen Lizenzen, aufgelistet in [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
+Code: MIT, siehe [LICENSE](LICENSE). Bilder: siehe [ASSETS-LICENSE.md](ASSETS-LICENSE.md). Schriften und andere fremde Teile behalten ihre eigenen Lizenzen, aufgelistet in [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
 
 Vibe Coding mit Claude. Tiere und Wiese sind KI-generiert, siehe [Bilder](#bilder).

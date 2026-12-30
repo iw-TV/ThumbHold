@@ -38,7 +38,7 @@ The animal and background pictures are AI generated, made with Nano Banana (Goog
 - AI pictures must not be passed off as human-made in order to deceive, see the [Prohibited Use Policy](https://policies.google.com/terms/generative-ai/use-policy?hl=en). Please keep this note if you pass the pictures on. The files also carry it in machine-readable form (IPTC field "Digital Source Type").
 - Google also does not allow using them to develop AI models.
 
-The MIT license covers the code, not the pictures.
+You may use, change and share the pictures freely. To the extent any rights exist in them, MIT applies here too. Details and legal background: [ASSETS-LICENSE.md](ASSETS-LICENSE.md).
 
 ## Contact
 
@@ -46,6 +46,6 @@ Tobias Vatheuer, Munich: [LinkedIn](https://de.linkedin.com/in/tobias-vatheuer-a
 
 ## License
 
-Code: MIT, see [LICENSE](LICENSE). Fonts and other parts by third parties keep their own licences, listed in [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
+Code: MIT, see [LICENSE](LICENSE). Pictures: see [ASSETS-LICENSE.md](ASSETS-LICENSE.md). Fonts and other parts by third parties keep their own licences, listed in [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
 
 Vibe coded with Claude. Animals and meadow are AI generated, see [Pictures](#pictures).

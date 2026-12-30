@@ -17,7 +17,7 @@ The code of this project is under the [MIT License](LICENSE). The parts below co
 | Animals, overall and meadow in `assets/` (also packed in `assets.js`), screenshot `docs/auspacken.jpg` | Nano Banana (Google Gemini), then cropped and scaled down | Note in the app and in the README, IPTC field "Digital Source Type" in each file |
 | Code | Claude (Anthropic), directed by Tobias Vatheuer | This file |
 
-The MIT License covers the code, not the pictures. What applies to the pictures is in the [README](README.en.md#pictures).
+What applies to the pictures is in [ASSETS-LICENSE.md](ASSETS-LICENSE.md).
 
 ## Names
 
