@@ -72,6 +72,16 @@ Vanilla JavaScript und Canvas 2D. Der Export rechnet jedes Bild einzeln über We
 
 PNG im Format 864 x 1152 (3:4), transparent. Einfarbiger Hintergrund wird automatisch entfernt. Im Flugbild sollten die Vorderpfoten weit nach links und rechts reichen: Die äußersten Stellen des Motivs werden als Pfoten erkannt.
 
+## Bilder
+
+Die Tier- und Hintergrundbilder sind KI-generiert, erstellt mit Nano Banana (Google Gemini). Kein Foto, kein echtes Tier. Für das Repository wurden sie zugeschnitten und verkleinert.
+
+- Google beansprucht laut seinen [Nutzungsbedingungen](https://policies.google.com/terms?hl=de) kein Eigentum an solchen Bildern, kann anderen aber gleiche oder ähnliche erzeugen.
+- KI-Bilder dürfen nicht als von Menschen gemacht ausgegeben werden, um andere zu täuschen, siehe [Richtlinie zur unzulässigen Nutzung](https://policies.google.com/terms/generative-ai/use-policy?hl=de). Bitte den Hinweis stehen lassen, wenn du die Bilder weitergibst.
+- Google untersagt außerdem, damit KI-Modelle zu entwickeln.
+
+Die MIT-Lizenz gilt für den Code, nicht für die Bilder.
+
 ## Lizenz
 
-Code: MIT, siehe [LICENSE](LICENSE). Schriften Baloo 2, Onest und Caveat: SIL Open Font License 1.1. mp4-muxer: MIT, Vanilagy. qrcode-generator: MIT, Kazuhiko Arase. Die Tier- und Hintergrundbilder sind KI-generiert.
+Code: MIT, siehe [LICENSE](LICENSE). Schriften Baloo 2, Onest und Caveat: SIL Open Font License 1.1. mp4-muxer: MIT, Vanilagy. qrcode-generator: MIT, Kazuhiko Arase.

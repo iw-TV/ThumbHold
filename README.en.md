@@ -30,6 +30,16 @@ After changing files in `assets/` or `fonts/`, run `python3 tools/pack-assets.py
 
 Vanilla JavaScript and Canvas 2D. `engine.js` draws every frame as a pure function of time. `export.js` renders frame by frame with WebCodecs and falls back to `canvas.captureStream()` with `MediaRecorder`.
 
+## Pictures
+
+The animal and background pictures are AI generated, made with Nano Banana (Google Gemini). They are not photos of real animals. They were cropped and scaled down for this repository.
+
+- Under its [Terms of Service](https://policies.google.com/terms?hl=en), Google does not claim ownership of such pictures, but may generate the same or similar ones for others.
+- AI pictures must not be passed off as human-made in order to deceive, see the [Prohibited Use Policy](https://policies.google.com/terms/generative-ai/use-policy?hl=en). Please keep this note if you pass the pictures on.
+- Google also does not allow using them to develop AI models.
+
+The MIT license covers the code, not the pictures.
+
 ## License
 
-Code: MIT, see [LICENSE](LICENSE). Fonts Baloo 2, Onest and Caveat: SIL Open Font License 1.1. mp4-muxer: MIT, Vanilagy. qrcode-generator: MIT, Kazuhiko Arase. The animal and background pictures are AI generated.
+Code: MIT, see [LICENSE](LICENSE). Fonts Baloo 2, Onest and Caveat: SIL Open Font License 1.1. mp4-muxer: MIT, Vanilagy. qrcode-generator: MIT, Kazuhiko Arase.
