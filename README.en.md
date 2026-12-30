@@ -22,7 +22,7 @@ The recipient opens an envelope, places both thumbs and flies, live in the brows
 
 ## Run
 
-Double-click `index.html`. No server, no build. For GitHub Pages: Settings > Pages > Deploy from a branch > `main` / root.
+Double-click `index.html`. No server, no build. For GitHub Pages: Settings > Pages > Source: GitHub Actions. Every push to `main` then goes live.
 
 After changing files in `assets/` or `fonts/`, run `python3 tools/pack-assets.py`.
 

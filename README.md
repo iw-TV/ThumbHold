@@ -39,7 +39,7 @@ flowchart LR
 
 `index.html` doppelklicken. Kein Server, kein Build.
 
-Für GitHub Pages: Repository kopieren (Fork), dann Settings > Pages > Deploy from a branch > `main` / root.
+Für GitHub Pages: Repository kopieren (Fork), dann Settings > Pages > Source: GitHub Actions. Jeder Push auf `main` geht danach online.
 
 ## Aufbau
 
