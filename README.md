@@ -80,8 +80,8 @@ Die Tier- und Hintergrundbilder sind KI-generiert, erstellt mit Nano Banana (Goo
 - KI-Bilder dürfen nicht als von Menschen gemacht ausgegeben werden, um andere zu täuschen, siehe [Richtlinie zur unzulässigen Nutzung](https://policies.google.com/terms/generative-ai/use-policy?hl=de). Bitte den Hinweis stehen lassen, wenn du die Bilder weitergibst.
 - Google untersagt außerdem, damit KI-Modelle zu entwickeln.
 
-Die MIT-Lizenz gilt für den Code, nicht für die Bilder.
+Du darfst die Bilder frei nutzen, ändern und weitergeben. Soweit Rechte daran bestehen, gilt auch hier MIT. Einzelheiten und Rechtslage: [ASSETS-LICENSE.md](ASSETS-LICENSE.md).
 
 ## Lizenz
 
-Code: MIT, siehe [LICENSE](LICENSE). Schriften Baloo 2, Onest und Caveat: SIL Open Font License 1.1. mp4-muxer: MIT, Vanilagy. qrcode-generator: MIT, Kazuhiko Arase.
+Code: MIT, siehe [LICENSE](LICENSE). Bilder: siehe [ASSETS-LICENSE.md](ASSETS-LICENSE.md). Schriften Baloo 2, Onest und Caveat: SIL Open Font License 1.1. mp4-muxer: MIT, Vanilagy. qrcode-generator: MIT, Kazuhiko Arase.

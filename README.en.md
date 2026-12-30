@@ -38,8 +38,8 @@ The animal and background pictures are AI generated, made with Nano Banana (Goog
 - AI pictures must not be passed off as human-made in order to deceive, see the [Prohibited Use Policy](https://policies.google.com/terms/generative-ai/use-policy?hl=en). Please keep this note if you pass the pictures on.
 - Google also does not allow using them to develop AI models.
 
-The MIT license covers the code, not the pictures.
+You may use, change and share the pictures freely. To the extent any rights exist in them, MIT applies here too. Details and legal background: [ASSETS-LICENSE.md](ASSETS-LICENSE.md).
 
 ## License
 
-Code: MIT, see [LICENSE](LICENSE). Fonts Baloo 2, Onest and Caveat: SIL Open Font License 1.1. mp4-muxer: MIT, Vanilagy. qrcode-generator: MIT, Kazuhiko Arase.
+Code: MIT, see [LICENSE](LICENSE). Pictures: see [ASSETS-LICENSE.md](ASSETS-LICENSE.md). Fonts Baloo 2, Onest and Caveat: SIL Open Font License 1.1. mp4-muxer: MIT, Vanilagy. qrcode-generator: MIT, Kazuhiko Arase.
